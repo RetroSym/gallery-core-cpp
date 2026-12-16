@@ -35,6 +35,10 @@ Used by RetroGallery, **verified on a real Nokia 808** inside that app. The core
 
 Same toolchain as the other Symbian projects: S60 3.2 SDK + GCCE, see [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain). Add the `core/*.cpp` files to an `.mmp`.
 
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
+
 ## Licence
 
 MIT, see `LICENSE`.
