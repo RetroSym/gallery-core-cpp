@@ -33,7 +33,7 @@ Used by RetroGallery, **verified on a real Nokia 808** inside that app. The core
 
 ## Build for Symbian
 
-Same toolchain as the other Symbian projects: S60 3.2 SDK + GCCE, see [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain). Add the `core/*.cpp` files to an `.mmp`.
+Same toolchain as the other Symbian projects: S60 3.2 SDK + GCCE, see [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain). Add the `core/*.cpp` files to an `.mmp`.
 
 ## Licence
 
